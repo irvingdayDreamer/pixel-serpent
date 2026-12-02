@@ -1,0 +1,30 @@
+{
+  "text": "Dream",
+  "seed": 220,
+  "density": 0.48,
+  "round_seconds": 47,
+  "background": [
+    "#080e20",
+    "#173c68",
+    "#589bc4"
+  ],
+  "tiles": [
+    "#315b8b",
+    "#4f87b6",
+    "#89c4e8",
+    "#c9efff"
+  ],
+  "snake": [
+    "#f0fbff",
+    "#c9efff",
+    "#89c4e8",
+    "#4f87b6",
+    "#315b8b"
+  ],
+  "text_gradient": [
+    "#4ca8ff",
+    "#c9efff"
+  ],
+  "empty_tile": "#102134",
+  "grid_line": "#c9efff"
+}

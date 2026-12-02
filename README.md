@@ -2,17 +2,41 @@
 
 A pixel snake roams a simulated contribution calendar, clears the board, and returns home as your name lights up in gradient pixels.
 
-![Pixel Serpent preview](./assets/pixel-serpent.svg)
+![A pink snake clears the calendar and reveals Dream in gradient pixels](./assets/demo.gif)
+
+A 10-second accelerated preview of the full animation. The default SVG runs for 47 seconds per round.
+
+**[Use it now](#copy-into-your-readme) · [Choose a theme](#themes) · [Customize your name](#make-it-yours)**
 
 ## Copy into your README
 
 Paste this into your GitHub profile README to use the pink **Dream** animation.
 
 ```markdown
-![Pixel Serpent](https://raw.githubusercontent.com/irvingdayDreamer/pixel-serpent/main/assets/pixel-serpent.svg)
+[![Pixel Serpent](https://raw.githubusercontent.com/irvingdayDreamer/pixel-serpent/main/assets/pixel-serpent.svg)](https://github.com/irvingdayDreamer/pixel-serpent)
 ```
 
 The board uses generated sample cells. Your GitHub contribution count has no effect on the animation.
+
+## Themes
+
+Each theme includes a complete configuration and a ready-to-use animated SVG. Click a preview to open its animation.
+
+| Theme | Pixel finale | Configuration |
+| --- | --- | --- |
+| Rose | [![Rose gradient pixel Dream](./assets/pixel-serpent-preview.png)](./assets/pixel-serpent.svg) | [Default](./config.json) |
+| Arctic | [![Arctic blue pixel Dream](./assets/arctic-preview.png)](./assets/arctic.svg) | [Arctic](./themes/arctic.json) |
+| Mint | [![Mint green pixel Dream](./assets/mint-preview.png)](./assets/mint.svg) | [Mint](./themes/mint.json) |
+
+Copy a theme directly by changing the image filename in the snippet to `arctic.svg` or `mint.svg`.
+
+To personalize a theme after cloning your fork, edit its JSON file and regenerate your profile animation.
+
+```sh
+python3 generate.py --config themes/arctic.json --output assets/pixel-serpent.svg
+```
+
+Use `themes/mint.json` for Mint, or edit `config.json` for Rose.
 
 ## Make it yours
 
@@ -36,7 +60,7 @@ python3 generate.py
 5. Open `assets/pixel-serpent.svg` in your browser to preview it, then commit and push.
 
 ```sh
-git add config.json assets/pixel-serpent.svg
+git add config.json themes assets/pixel-serpent.svg
 git commit -m "Customize Pixel Serpent"
 git push
 ```
@@ -68,18 +92,6 @@ All colors use six-digit hex values such as `#ff83ab`.
 
 The default theme is charcoal to rose, with a red-to-pink pixel **Dream** finale. Most letters use uppercase pixel shapes. The lowercase `r`, `e`, `a` and `m` have dedicated shapes.
 
-For a blue theme, try these values in `config.json`, keeping its other settings.
-
-```json
-{
-  "text": "HELLO",
-  "background": ["#080e20", "#173c68", "#589bc4"],
-  "tiles": ["#315b8b", "#4f87b6", "#89c4e8", "#c9efff"],
-  "snake": ["#f0fbff", "#c9efff", "#89c4e8", "#4f87b6", "#315b8b"],
-  "text_gradient": ["#4ca8ff", "#c9efff"]
-}
-```
-
 You can also choose a configuration file and output path.
 
 ```sh
@@ -100,6 +112,10 @@ Routes are computed when you generate the SVG and repeat during playback. The sa
 ## 中文快速使用
 
 直接复制上面的第一段 Markdown 即可使用默认动画。想改名字、黑粉渐变、方块颜色或速度，先 Fork 项目，修改 `config.json`，运行 `python3 generate.py`，然后提交生成的 SVG。最后把引用链接中的用户名改成自己的。名字支持 1–9 个英文字母、数字、空格、连字符或下划线。
+
+## Sharing
+
+[Copy a short project introduction](./docs/SHARING.md) for your post or demo. The full animation and the 10-second preview are included in `assets/`.
 
 ## License
 
